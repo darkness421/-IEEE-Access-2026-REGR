@@ -6,7 +6,7 @@ Research on aerial multi-object tracking, explainable deepfake analysis, and cro
 
 | Project | Publication / status | Paper | Code |
 | --- | --- | --- | --- |
-| **[SAGE-Prompt](projects/SAGE-Prompt/README.md)** — Structured Attribution Guarded Explanation for Explainable Deepfake Question Answering | ACM Web Conference (WWW), 2026 · Published | [DOI](https://doi.org/10.1145/3774904.3792898) · [ACM PDF](https://dl.acm.org/doi/pdf/10.1145/3774904.3792898) | Original implementation not yet linked |
+| **[SAGE-Prompt](projects/SAGE-Prompt/README.md)** — Structured Attribution Guarded Explanation for Explainable Deepfake Question Answering | ACM Web Conference (WWW), 2026 · Published | [DOI](https://doi.org/10.1145/3774904.3792898) · [ACM PDF](https://dl.acm.org/doi/pdf/10.1145/3774904.3792898) | Planned with IEEE Transactions journal extension |
 | **TriStreamFusion** — Semantic-Conditioned TriStreamFusion for Cross-Dataset Deepfake Detection | IEEE Access, 2026 · Published | [DOI](https://doi.org/10.1109/ACCESS.2026.3737167) | [Research code](https://github.com/park3010/Deepfake-Detection) |
 | **REGR** — Reciprocal Evidence-Graph Refinement for Aerial Multi-Object Tracking | SSRN preprint available · Under review | [Preprint](https://doi.org/10.2139/ssrn.7506854) | [Implementation and usage](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-public-release) |
 | Multi-object tracking | Pattern Recognition · Under review | — | — |
@@ -20,7 +20,7 @@ Structured attribution and grounded explanations for deepfake question answering
 - Paper: [ACM Digital Library](https://doi.org/10.1145/3774904.3792898)
 - Proceedings of the ACM Web Conference 2026, pp. 8513–8516.
 - Project: [publication page and citation](projects/SAGE-Prompt/README.md).
-- Code: the original conference implementation has not yet been identified for linking. The separate journal-extension implementation is not a substitute for the published conference code.
+- Code: planned for public release alongside an extended version of SAGE-Prompt intended for an IEEE Transactions journal.
 
 ### TriStreamFusion — IEEE Access 2026
 
