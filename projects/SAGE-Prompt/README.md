@@ -18,7 +18,7 @@ SAGE-Prompt studies explainable deepfake question answering with structured attr
 
 ## Implementation
 
-The original conference implementation has not yet been located for release. This page is a publication record, not a code release. A separate follow-up journal project is not distributed here.
+The source code is planned for public release alongside an extended version of SAGE-Prompt intended for an IEEE Transactions journal. This page provides the published conference paper and citation; the extension code is not publicly available yet.
 
 ## Citation
 
