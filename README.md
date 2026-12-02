@@ -1,28 +1,6 @@
-# REGR: Reciprocal Evidence-Graph Refinement for Aerial Multi-Object Tracking
+# Multi-UAV Small Object Detection — Historical Workspace
 
-**Status:** SSRN preprint available (September 22, 2026) · Under review
-
-**Paper:** [SSRN preprint](https://doi.org/10.2139/ssrn.7506854) · **Public implementation:** [`regr-public-release`](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-public-release)
-
-The current manuscript studies deterministic temporal identity refinement of frozen aerial tracklets. The paper code and experiment records are on the **[`regr-paper` branch](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-paper)**.
-
-- [Paper overview and scope](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-paper#readme)
-- [Implementation and reproducibility guide](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/blob/regr-paper/docs/REGR_REPRODUCIBILITY.md)
-- [Complete MMOT comparison](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/blob/regr-paper/reproducibility/ivc_professor_review_20260914/main_comparison.csv)
-- [Qualitative examples and provenance](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-paper/reproducibility/ivc_professor_review_20260914/evidence/detector_temporal_cases)
-
-REGR links compatible tracklets through reciprocal predecessor-successor selection while preserving boxes, classes, scores, and observation counts. The study evaluates all 50 MMOT test sequences with three upstream trackers under oracle and detector inputs. Historical result keys retain the name `com3d_reciprocal_guard`; the guide explains their correspondence to REGR.
-
-The repository name reflects earlier multi-UAV and 3D project work. The default `main` branch retains that older scaffold; use `regr-paper` for the current manuscript. Its experiment baseline is commit `2a033849f1746604db774c95537f0400b5e513a2` on `server-baseline-pipeline`.
-
-This repository is public as of 2026-12-02. For the curated implementation, configuration, tests, and synthetic example, use `regr-public-release`. Raw datasets, full caches, checkpoints, and external source workspaces are not bundled. See the release branch README for the licensing status.
-
----
-
-<details>
-<summary>Earlier project setup (legacy main-branch scaffold)</summary>
-
-# Multi-UAV Small Object Detection
+> **REGR has moved to its dedicated repository:** [darkness421/REGR](https://github.com/darkness421/REGR). Use that repository for the paper, source code, installation instructions, and citation. This historical workspace retains the earlier multi-UAV setup and existing branches for provenance.
 
 This repository contains code and configuration files for a multi-UAV small
 object detection pipeline in an urban coastal scene. The project combines
@@ -76,5 +54,3 @@ multi-view fusion mode, and uncertainty-driven re-observation options.
    UAV camera rigs, and export synchronized frames with camera poses.
 4. Use the structures in `src/multi_uav_pipeline/` to load mission metadata and
    pass it to downstream detection, fusion, and re-observation modules.
-
-</details>
