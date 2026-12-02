@@ -1,7 +1,5 @@
 # REGR: Reciprocal Evidence-Graph Refinement for Aerial Multi-Object Tracking
 
-[Research portfolio — selected publications and code](RESEARCH_PORTFOLIO.md)
-
 **Status:** SSRN preprint available (September 22, 2026) · Under review
 
 **Paper:** [SSRN preprint](https://doi.org/10.2139/ssrn.7506854) · **Public implementation:** [`regr-public-release`](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-public-release)
