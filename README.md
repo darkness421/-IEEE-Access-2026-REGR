@@ -1,5 +1,9 @@
 # REGR: Reciprocal Evidence-Graph Refinement for Aerial MOT
 
+**Status:** SSRN preprint available (September 22, 2026) · Under review
+
+**Paper:** [SSRN preprint / DOI](https://doi.org/10.2139/ssrn.7506854)
+
 REGR is a deterministic post-processing method for aerial multi-object
 tracking. It builds temporal candidate edges from frozen tracker observations
 and tracklet descriptors, then updates identity labels without adding,
