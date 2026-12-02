@@ -1,5 +1,9 @@
 # REGR: Reciprocal Evidence-Graph Refinement for Aerial Multi-Object Tracking
 
+[Research portfolio — selected publications and code](RESEARCH_PORTFOLIO.md)
+
+**Paper:** [SSRN preprint](https://doi.org/10.2139/ssrn.7506854) · **Public implementation:** [`regr-public-release`](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-public-release)
+
 The current manuscript studies deterministic temporal identity refinement of frozen aerial tracklets. The paper code and experiment records are on the **[`regr-paper` branch](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-paper)**.
 
 - [Paper overview and scope](https://github.com/darkness421/Multi-drone-small-object-detection-with-3d-generation/tree/regr-paper#readme)
@@ -11,7 +15,7 @@ REGR links compatible tracklets through reciprocal predecessor-successor selecti
 
 The repository name reflects earlier multi-UAV and 3D project work. The default `main` branch retains that older scaffold; use `regr-paper` for the current manuscript. Its experiment baseline is commit `2a033849f1746604db774c95537f0400b5e513a2` on `server-baseline-pipeline`.
 
-As of 2026-09-17 this repository is private. Anonymous reviewer access requires a public release. Raw datasets, full caches, checkpoints, and external source workspaces are not bundled.
+This repository is public as of 2026-12-02. For the curated implementation, configuration, tests, and synthetic example, use `regr-public-release`. Raw datasets, full caches, checkpoints, and external source workspaces are not bundled. See the release branch README for the licensing status.
 
 ---
 
